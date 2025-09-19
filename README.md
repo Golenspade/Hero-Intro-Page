@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Margelo 介绍页面
 
-## Getting Started
+这是一个使用现代技术栈构建的专业介绍页面，展示了 Margelo 团队的能力和项目。
 
-First, run the development server:
+## 🛠️ 技术栈
+
+- **Next.js** - React 框架
+- **TypeScript** - 带类型的 JavaScript
+- **Tailwind CSS** - CSS 框架
+- **Lucide React** - 图标库
+- **Embla Carousel** - 轮播组件库
+- **Vercel** - 部署平台
+
+## 🚀 功能特性
+
+- 响应式设计，适配各种设备
+- 现代化的 UI/UX 设计
+- 平滑滚动导航
+- 交互式项目轮播展示
+- 联系表单（可集成 Formspree）
+- 性能优化的图片和动画
+- TypeScript 类型安全
+- SEO 友好
+
+## 📦 安装和运行
 
 ```bash
+# 安装依赖
+npm install
+
+# 启动开发服务器
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# 构建生产版本
+npm run build
+
+# 启动生产服务器
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎨 页面结构
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **导航栏** - 固定顶部导航，支持移动端菜单
+2. **英雄区域** - 团队介绍和核心信息展示
+3. **技术栈展示** - Ingredients 区域，展示使用的技术
+4. **项目轮播** - 使用 Embla Carousel 展示团队项目
+5. **联系表单** - 可集成 Formspree 的联系表单
+6. **页脚** - 公司信息和社交媒体链接
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🔧 自定义
 
-## Learn More
+### 修改内容
+- 在 `src/components/` 目录下的各个组件中修改内容
+- 在 `src/app/layout.tsx` 中修改页面元数据
 
-To learn more about Next.js, take a look at the following resources:
+### 修改样式
+- 使用 Tailwind CSS 类名进行样式调整
+- 在 `src/app/globals.css` 中添加自定义 CSS
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 添加项目
+- 在 `src/components/ProjectCarousel.tsx` 中的 `projects` 数组中添加新项目
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🚀 部署
 
-## Deploy on Vercel
+### Vercel 部署
+1. 将代码推送到 GitHub
+2. 在 [Vercel](https://vercel.com) 上导入项目
+3. 自动部署完成
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 其他平台
+项目可以部署到任何支持 Next.js 的平台，如 Netlify、AWS Amplify 等。
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📝 环境变量
+
+如果需要集成 Formspree 或其他服务，在 `.env.local` 中添加相应的环境变量：
+
+```bash
+NEXT_PUBLIC_FORMSPREE_ID=your_formspree_id
+```
+
+## 🤝 贡献
+
+欢迎提交 Issue 和 Pull Request 来改进这个项目。
+
+## 📄 许可证
+
+MIT License
